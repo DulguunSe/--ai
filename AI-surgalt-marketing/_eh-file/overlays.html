@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="mn">
+<head>
+<meta charset="utf-8">
+<title>Reel overlays</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;700&family=Inter:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root { --navy:#0B1020; --lime:#C6F432; --text:#F5F7FA; --muted:#A9B3CC; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: transparent; }
+  .frame { position: relative; width: 1080px; height: 1920px; font-family: Inter, sans-serif; color: var(--text); overflow: hidden; }
+  .display { font-family: Unbounded, Inter, sans-serif; }
+  .scene { display: none; position: absolute; inset: 0; }
+  .scene.on { display: block; }
+  .cap { position: absolute; left: 40px; right: 40px; top: 1170px; display: flex; justify-content: center; }
+  .cap div { background: rgba(11,16,32,.84); border-radius: 30px; padding: 30px 40px; text-align: center; font-size: 58px; font-weight: 600; line-height: 1.15; }
+  .cap.sm div { font-size: 52px; }
+  .lime { color: var(--lime); }
+  .stat { position: absolute; left: 80px; right: 80px; top: 560px; text-align: center; }
+  .stat .num { font-size: 300px; font-weight: 700; color: var(--lime); line-height: 1; letter-spacing: -.02em; }
+  .stat .txt { margin-top: 40px; font-size: 62px; font-weight: 600; line-height: 1.25; }
+  .src { position: absolute; left: 0; right: 0; top: 1520px; text-align: center; font-size: 30px; color: var(--muted); }
+  /* end card */
+  .card { position: absolute; left: 70px; right: 70px; top: 330px; display: flex; flex-direction: column; gap: 34px; }
+  .chip { align-self: flex-start; border: 3px solid var(--lime); color: var(--lime); border-radius: 999px; padding: 12px 26px; font-size: 30px; font-weight: 700; letter-spacing: .06em; }
+  .card h1 { margin: 0; font-size: 82px; font-weight: 600; line-height: 1.08; }
+  .sessions { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+  .sess { background: rgba(20,26,46,.92); border: 2px solid #263052; border-radius: 30px; padding: 30px 32px; }
+  .sess .k { font-size: 28px; font-weight: 700; color: var(--muted); letter-spacing: .05em; }
+  .sess .d { font-size: 56px; font-weight: 600; margin-top: 8px; }
+  .band { background: var(--lime); color: var(--navy); border-radius: 34px; padding: 34px 40px; display: flex; flex-direction: column; gap: 6px; }
+  .band .k { font-size: 28px; font-weight: 700; letter-spacing: .05em; }
+  .band .p { font-size: 92px; font-weight: 700; line-height: 1.05; }
+  .band .ph { font-size: 52px; font-weight: 700; margin-top: 8px; }
+  .ai { position: absolute; left: 0; right: 0; top: 1600px; text-align: center; font-size: 30px; font-weight: 500; color: var(--muted); }
+  .dim { position: absolute; inset: 0; background: rgba(11,16,32,.55); }
+</style>
+</head>
+<body>
+<div class="frame">
+
+  <div class="scene" id="s1"><div class="cap"><div class="display">Хүүхэд тань AI-г<br><span class="lime">юунд</span> ашигладаг вэ?</div></div></div>
+  <div class="scene" id="s2"><div class="cap"><div class="display">Даалгавраа<br><span class="lime">хуулахад</span> уу?</div></div></div>
+  <div class="scene" id="s3"><div class="cap"><div class="display">Эсвэл<br><span class="lime">бүтээхэд</span> үү?</div></div></div>
+
+  <div class="scene" id="s4a">
+    <div class="stat"><div class="num display">7/10</div><div class="txt">өсвөр насны хүүхэд<br>хичээлдээ AI ашигладаг</div></div>
+    <div class="src">Common Sense Media, 2026 · АНУ-д хийсэн судалгаа</div>
+  </div>
+  <div class="scene" id="s4b">
+    <div class="stat"><div class="num display">27%</div><div class="txt">нь л зөв хэрэглэхийг<br>багшаасаа сонссон</div></div>
+    <div class="src">Common Sense Media, 2026 · АНУ-д хийсэн судалгаа</div>
+  </div>
+
+  <div class="scene" id="s5"><div class="cap"><div class="display">7 хоног · 4 бүтээл<br><span class="lime">AI-н ёс зүй</span></div></div></div>
+  <div class="scene" id="s6"><div class="cap sm"><div class="display">15 сурагч · 2 багш<br><span class="lime">Demo Day-д таныг урина</span></div></div></div>
+
+  <div class="scene" id="s7">
+    <div class="dim"></div>
+    <div class="card">
+      <div class="chip">10–12-Р АНГИЙН AI СУРГАЛТ</div>
+      <h1 class="display">AI-г хуулах биш,<br><span class="lime">бүтээж сурна.</span></h1>
+      <div class="sessions">
+        <div class="sess"><div class="k">1-Р ЭЭЛЖ</div><div class="d display">12.21–12.27</div></div>
+        <div class="sess"><div class="k">2-Р ЭЭЛЖ</div><div class="d display">01.11–01.17</div></div>
+      </div>
+      <div class="band">
+        <div class="k">ТӨЛБӨР · 15 СУУДАЛ</div>
+        <div class="p display">480,000₮</div>
+        <div class="ph">[Утасны дугаар]</div>
+      </div>
+    </div>
+    <div class="ai">Зарим дүрсийг AI-аар бүтээв. Хүүхэд тань ч ингэж сурна.</div>
+  </div>
+
+</div>
+<script>
+  const id = (location.hash || '#s1').slice(1);
+  document.getElementById(id).classList.add('on');
+</script>
+</body>
+</html>

@@ -5,7 +5,7 @@ AI ВИДЕОНЫ PROMPT-УУД — "AI-г хуулахад уу, бүтээхэ
 Prompt-ыг бүтнээр нь хуулж тавина. Текст, хадмал, дуу оруулгыг дараа нь CapCut дээр нэмнэ.
 
 
-КЛИП A — 1-р хэсэг, дэгээ (4 сек) — жишээ нь гарсан: 4a_AI_jishee_klip-A.mp4
+КЛИП A — 1-р хэсэг, дэгээ (4 сек) — гарсан: reel-scenes/scene1_degee_A.mp4
 --------------------------------------------------------------------------
 Vertical smartphone video, photorealistic, looks like real handheld phone footage, not cinematic. Winter evening in a small apartment in Ulaanbaatar, frost on the window, distant city lights outside. A high school student in a grey hoodie sits on a sofa, seen from behind and slightly to the side, face not visible, quietly staring at a phone. The phone screen glow lights the side of the hoodie. Warm table lamp light, natural colors, slight grain. The camera slowly pushes in toward the shoulder. Quiet room tone, faint traffic outside. No dialogue, no music, no on-screen text, no subtitles, no logos, phone screen content blurred and unreadable.
 
