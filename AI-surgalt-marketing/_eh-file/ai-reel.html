@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="mn">
+<head>
+<meta charset="utf-8">
+<title>AI-аар бодит мэт reel хийх заавар</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+  :root { --navy:#0B1020; --lime:#C6F432; --ink:#1A1F2E; --muted:#5B6478; --line:#DDE2EC; --soft:#F4F6FA; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: Inter, system-ui, sans-serif; color: var(--ink); font-size: 10.5pt; line-height: 1.5; }
+  .display { font-family: Unbounded, Inter, sans-serif; }
+  header { background: var(--navy); color: #F5F7FA; border-radius: 14px; padding: 18px 24px; margin-bottom: 14px; }
+  header .kicker { display: inline-block; background: var(--lime); color: var(--navy); font-weight: 700; font-size: 8.5pt; letter-spacing: .08em; border-radius: 999px; padding: 4px 10px; }
+  header h1 { margin: 10px 0 6px; font-size: 19pt; line-height: 1.15; font-weight: 600; }
+  header h1 span { color: var(--lime); }
+  header p { margin: 0; color: #A9B3CC; font-size: 10pt; }
+  h2 { font-family: Unbounded, Inter, sans-serif; font-size: 12pt; font-weight: 600; margin: 20px 0 8px; color: var(--navy); }
+  h3 { font-size: 10.5pt; margin: 0 0 4px; }
+  p { margin: 0 0 8px; }
+  table { width: 100%; border-collapse: collapse; font-size: 9.5pt; table-layout: fixed; }
+  th { text-align: left; font-size: 8pt; letter-spacing: .05em; color: var(--muted); font-weight: 700; padding: 7px 8px; border-bottom: 2px solid var(--navy); }
+  td { padding: 8px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  tr { break-inside: avoid; }
+  .pill { display: inline-block; font-size: 7.5pt; font-weight: 700; letter-spacing: .05em; border-radius: 999px; padding: 2px 8px; white-space: nowrap; }
+  .ai { background: var(--navy); color: var(--lime); }
+  .real { background: #E4F7C4; color: #2F4A00; }
+  .gfx { background: #E6E9F2; color: #2A3142; }
+  .lead { background: var(--soft); border-left: 4px solid var(--lime); border-radius: 8px; padding: 12px 14px; margin: 0 0 6px; }
+  .clip { border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; margin-bottom: 10px; break-inside: avoid; }
+  .clip .head { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; margin-bottom: 6px; }
+  .clip .meta { font-size: 8.5pt; color: var(--muted); white-space: nowrap; }
+  .prompt { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 8.3pt; line-height: 1.45; background: var(--soft); border-radius: 8px; padding: 9px 11px; margin: 6px 0; white-space: pre-wrap; }
+  .mn { font-size: 9.5pt; color: #2A3142; margin: 0; }
+  ol, ul { margin: 0 0 8px; padding-left: 20px; }
+  li { margin-bottom: 5px; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .sample { display: flex; gap: 14px; align-items: center; background: var(--soft); border-radius: 12px; padding: 10px; margin-bottom: 10px; break-inside: avoid; }
+  .sample img { width: 96px; border-radius: 8px; display: block; }
+  .src { font-size: 8.5pt; color: var(--muted); margin-top: 18px; border-top: 1px solid var(--line); padding-top: 8px; }
+  .avoid { break-inside: avoid; }
+  b { font-weight: 600; }
+</style>
+</head>
+<body>
+
+<header>
+  <span class="kicker">AI REEL · БҮТЭЭХ ЗААВАР</span>
+  <h1 class="display">AI-аар бодит мэт reel хийх<br><span>"AI-г хуулахад уу, бүтээхэд үү?"</span></h1>
+  <p>Одоогийн reel-ийн зохиолыг (3_reel_zohiol.pdf) AI-аар бүтээх заавар · 2026.12.13</p>
+</header>
+
+<div class="lead"><b>Зөвлөмж: холимог арга.</b> Дүрслэх зураглалыг (b-roll) AI-аар хийж, багш, лаб, хүүхдийн бүтээлийг бодитоор авна. Эцэг эх бодит багш, бодит лабад итгэдэг. AI харин өрнөл, уур амьсгалыг хурдан, хямд бүтээнэ. Энэ нь сургалтын агуулгатай ч нийцнэ: төгсгөлд "Энэ reel-ийн зарим дүрсийг AI-аар бүтээв. Хүүхэд тань ч ингэж сурна" гэж бичвэл ил тод байхаас гадна өөрөө сурталчилгаа болно.</div>
+
+<h2>Хэсэг бүрийг юугаар хийх вэ</h2>
+<table>
+  <colgroup><col style="width:17%"><col style="width:27%"><col style="width:56%"></colgroup>
+  <thead><tr><th>Хэсэг</th><th>Арга</th><th>Яагаад</th></tr></thead>
+  <tbody>
+    <tr><td><b>1. Дэгээ</b><br>0–3 с</td><td><span class="pill ai">AI · клип A</span></td><td>Гэрийн орчин, хүүхэд араасаа харагдана. AI энэ төрлийн дүрсийг хамгийн бодитоор гаргадаг. Жинхэнэ хүүхэд зураг авалтад оролцох шаардлагагүй болно.</td></tr>
+    <tr><td><b>2. Асуудал</b><br>3–7 с</td><td><span class="pill real">Бодит дэлгэцийн бичлэг</span><br><span class="pill ai" style="margin-top:4px">нөөц: клип B</span></td><td>AI дэлгэц дээрх бичгийг гажуудуулдаг. Чатботоос хуулж буй бодит дэлгэцийн бичлэг илүү үнэмшилтэй.</td></tr>
+    <tr><td><b>3. Эргэлт</b><br>7–13 с</td><td><span class="pill real">Бодит бүтээл</span> + <span class="pill ai">клип C</span></td><td>Постер, видео, вэб сайт, апп бол нотолгоо тул багш нарын өөрсдөө хийсэн бодит бүтээлийг үзүүлнэ. Хооронд нь 2–3 секундийн AI лабын дүрс оруулна.</td></tr>
+    <tr><td><b>4. Нотолгоо</b><br>13–19 с</td><td><span class="pill gfx">График</span> + <span class="pill ai">клип D</span></td><td>"7/10", "27%" гэх мэт тоо, текстийг CapCut эсвэл Canva дээр бичнэ. AI тоо, үсгийг алдаатай гаргадаг. AI-аар зөвхөн хөдөлгөөнт дэвсгэр хийнэ.</td></tr>
+    <tr><td><b>5. Санал</b><br>19–26 с</td><td><span class="pill real">Бодит багш</span></td><td>Эцэг эх хүүхдийг нь хэн заахыг харах ёстой. AI-аар хийсэн "багш" итгэлийг сулруулж, хуурамч сэтгэгдэл төрүүлнэ.</td></tr>
+    <tr><td><b>6. Итгэл</b><br>26–30 с</td><td><span class="pill real">Бодит лаб</span> + <span class="pill ai">клип E</span></td><td>Лаб бодит байх ёстой (2 сек). Дараа нь хүүхэд ээждээ аппаа үзүүлж буй AI дүрс (2–3 сек) нь Demo Day-д болох зүйлийг дүрсэлнэ.</td></tr>
+    <tr><td><b>7. Уриалга</b><br>30–35 с</td><td><span class="pill gfx">График</span></td><td>Постертой ижил загвар. Доор нь жижгээр "Зарим дүрсийг AI-аар бүтээв" гэж бичнэ.</td></tr>
+  </tbody>
+</table>
+
+<h2>AI видеоны prompt-ууд</h2>
+<p>Видео загварууд англи хэл дээрх prompt-ийг хамгийн сайн ойлгодог тул prompt-ууд англиар бичигдсэн. Доор нь монгол тайлбар бий. Бүх клипийг босоо 9:16 хэмжээгээр, яриа, бичиггүйгээр гаргана. Текст, хадмал, дуу оруулгыг дараа нь CapCut дээр нэмнэ.</p>
+
+<div class="sample">
+  <img src="sample-strip.png" style="width:290px">
+  <div>
+    <h3>Жишээ: клип A-г туршиж гаргав</h3>
+    <p class="mn">Доорх клип A-ийн prompt-оор Gemini Omni Flash загвараар гаргасан 4 секундийн клип (1080 × 1920, 24 fps, орчны дуутай). Файл: 4a_AI_jishee_klip-A.mp4. Цонхны хярууны хээ, хотын гэрэл, чийдэнгийн гэрэл бодит харагдаж байна. Prompt-д "нүүр харагдахгүй" гэсэн ч хажуу нүүр бага зэрэг харагдсан. Ингээд ашиглаж эсвэл дахин гаргаж болно.</p>
+  </div>
+</div>
+
+<div class="clip">
+  <div class="head"><h3>Клип A · 1-р хэсэг, дэгээ</h3><span class="meta">4 сек · 9:16 · 1080p</span></div>
+  <div class="prompt">Vertical smartphone video, photorealistic, looks like real handheld phone footage, not cinematic. Winter evening in a small apartment in Ulaanbaatar, frost on the window, distant city lights outside. A high school student in a grey hoodie sits on a sofa, seen from behind and slightly to the side, face not visible, quietly staring at a phone. The phone screen glow lights the side of the hoodie. Warm table lamp light, natural colors, slight grain. The camera slowly pushes in toward the shoulder. Quiet room tone, faint traffic outside. No dialogue, no music, no on-screen text, no subtitles, no logos, phone screen content blurred and unreadable.</div>
+  <p class="mn">Өвлийн орой, Улаанбаатарын байранд ахлах ангийн сурагч буйдан дээр суугаад утсаа ширтэж байна. Араас нь харагдана, камер аажим ойртоно.</p>
+</div>
+
+<div class="clip">
+  <div class="head"><h3>Клип B · 2-р хэсэг, асуудал (нөөц хувилбар)</h3><span class="meta">4 сек · 9:16 · 1080p</span></div>
+  <div class="prompt">Vertical smartphone video, photorealistic handheld footage. Night, a student's desk lit only by a laptop screen. Over-the-shoulder view from behind, face not visible. The student scrolls quickly, then leans back in the chair looking bored. Cool blue screen light, dark room, slight grain. Laptop screen blurred and unreadable. No dialogue, no music, no on-screen text, no subtitles, no logos.</div>
+  <p class="mn">Шөнө, зөөврийн компьютерийн гэрэлд сурагч дэлгэц гүйлгэж байгаад уйдсан байдалтай налайна. Бодит дэлгэцийн бичлэг авч чадахгүй бол л ашиглана.</p>
+</div>
+
+<div class="clip">
+  <div class="head"><h3>Клип C · 3-р хэсэг, лабын дүрс</h3><span class="meta">6 сек · 9:16 · 1080p</span></div>
+  <div class="prompt">Vertical smartphone video, photorealistic, natural handheld look. Bright computer classroom on a winter afternoon, soft daylight through large windows. Three high school students sit at desktop computers working on creative projects; one points at a monitor and the others lean in and smile. The camera glides slowly along the row of desks at shoulder height. Monitor screens softly blurred, no readable text. Warm, natural colors. Light keyboard sounds and quiet chatter, no clear speech. No on-screen text, no subtitles, no logos.</div>
+  <p class="mn">Өвлийн өдөр, гэгээтэй компьютерийн анги. Гурван сурагч бүтээл хийж байгаад нэг нь дэлгэц заахад бусад нь инээмсэглэнэ.</p>
+</div>
+
+<div class="clip">
+  <div class="head"><h3>Клип D · 4-р хэсэг, тооны дэвсгэр</h3><span class="meta">5 сек · 9:16 · 1080p</span></div>
+  <div class="prompt">Vertical abstract motion background. Deep navy blue background with thin glowing lime-green lines forming a slowly moving network of connected dots, gentle parallax, calm and minimal, large empty space in the center for text to be added later. No text, no letters, no numbers, no logos, no people. Soft ambient hum.</div>
+  <p class="mn">Хар хөх дэвсгэр дээр ногоон шар сүлжээ аажим хөдөлнө. Голд нь "7/10", "27%" гэсэн тоог CapCut дээр байрлуулна.</p>
+</div>
+
+<div class="clip">
+  <div class="head"><h3>Клип E · 6-р хэсэг, эцэг эхэд үзүүлж буй дүрс</h3><span class="meta">4 сек · 9:16 · 1080p</span></div>
+  <div class="prompt">Vertical smartphone video, photorealistic handheld footage. Evening at a kitchen table in a Mongolian family apartment, warm light. A high school student proudly shows a mother an app on a phone; the mother leans in, smiles and nods. Filmed from slightly behind the student's shoulder so the student's face is mostly hidden; the mother's face looks natural. Phone screen blurred. Natural colors, slight grain. Quiet room sound, no clear speech, no music. No on-screen text, no subtitles, no logos.</div>
+  <p class="mn">Орой, гал тогооны ширээнд сурагч ээждээ утсан дээрх аппаа бахархалтайгаар үзүүлэхэд ээж нь инээмсэглэн толгой дохино.</p>
+</div>
+
+<div class="avoid">
+<h2>Бодит мэт харагдуулах 8 арга</h2>
+<ol>
+  <li><b>"Утсаар авсан" гэж бич.</b> "Smartphone video, handheld, natural light, slight grain" гэвэл энгийн бичлэг шиг харагдана. "Cinematic, 8K, ultra detailed" гэвэл хэт гоё, AI шиг болно.</li>
+  <li><b>Клип богино, хөдөлгөөн энгийн байх.</b> 3–6 секунд хангалттай. Хурдан, нарийн хөдөлгөөн гажуудал үүсгэдэг.</li>
+  <li><b>Гар, нүүр, бичгээс зайлсхий.</b> AI-ийн хамгийн сул тал бол хуруу, ойрын нүүр, дэлгэц дээрх бичиг. Араас нь, мөрөн дээгүүр авч, дэлгэцийг бүдэг болго.</li>
+  <li><b>Гэрлийг бүх клипэд ижил бич.</b> "Winter evening, warm lamp light" эсвэл "soft winter daylight" гэдгийг давтвал бүх клип нэг өдөр авсан мэт харагдана.</li>
+  <li><b>Бодит бичлэгтэй холь.</b> Бодит багш, лаб, дэлгэцийн бичлэгийн хооронд AI клип оруулахад бүхэлдээ бодит мэт санагдана.</li>
+  <li><b>Текстийг AI-аар бүү хий.</b> Хадмал, тоо, огноо, утасны дугаарыг CapCut дээр нэмнэ.</li>
+  <li><b>Нэг өнгөний тохиргоо (filter) хэрэглэ.</b> CapCut дээр бүх клипэд ижил өнгөний тохиргоо хийвэл AI, бодит бичлэгийн ялгаа арилна.</li>
+  <li><b>Клип бүрийг 2–3 удаа гаргаж, хамгийн сайныг нь сонго.</b> Нэг удаад төгс гарах нь ховор.</li>
+</ol>
+</div>
+
+<div class="avoid">
+<h2>Монгол дуу оруулга</h2>
+<p>AI видео загварууд монгол яриаг найдвартай гаргадаггүй. Тиймээс клипүүдийг яриагүй гаргаж, дуу оруулгыг тусад нь бичнэ.</p>
+<table>
+  <colgroup><col style="width:24%"><col style="width:46%"><col style="width:30%"></colgroup>
+  <thead><tr><th>Сонголт</th><th>Давуу тал</th><th>Үнэ</th></tr></thead>
+  <tbody>
+    <tr><td><b>Багшийн өөрийн дуу</b> (санал болгож байна)</td><td>Хамгийн бодит, эцэг эх таны дууг Demo Day дээр дахин сонсоно. Утсаараа чимээгүй өрөөнд бичнэ.</td><td>Үнэгүй</td></tr>
+    <tr><td><b>Chimege Reader</b></td><td>Монгол хэлний AI дуу, 7 дуу хоолой, сэтгэл хөдлөлийн тохиргоотой. Монгол компани.</td><td>Starter $2.99/сар (10,000 тэмдэгт), үнэгүй туршилттай</td></tr>
+    <tr><td><b>ElevenLabs v3 / v4</b></td><td>Монгол хэлийг дэмждэг загварууд. Өөрийн бүртгэлээр ашиглана.</td><td>Багцаас хамаарна</td></tr>
+  </tbody>
+</table>
+</div>
+
+<div class="two avoid">
+  <div>
+    <h2>Угсрах дараалал (CapCut)</h2>
+    <ol>
+      <li>AI клип A–E-г гаргаж, хамгийн сайныг нь сонгоно.</li>
+      <li>Багшийн хэсэг, лаб, бүтээлийн дэлгэцийн бичлэгийг утсаараа авна.</li>
+      <li>Дуу оруулгыг бичнэ (35 секунд).</li>
+      <li>CapCut дээр 1080 × 1920 төсөл нээж, зохиолын дарааллаар байрлуулна.</li>
+      <li>Хадмал, тоо, мэдээллийн дэлгэц, хөгжим нэмнэ.</li>
+      <li>Бүх клипэд нэг өнгөний тохиргоо хийнэ.</li>
+      <li>1080p, 30 fps-ээр гаргана.</li>
+    </ol>
+  </div>
+  <div>
+    <h2>Зардал, хугацаа</h2>
+    <ul>
+      <li><b>AI клип (Gemini Omni Flash, Composio-оор):</b> 1080p нь секундэд $0.104. Таван клип нийт 23 секунд буюу ойролцоогоор $2.4. Дахин гаргалт оруулбал $4–5.</li>
+      <li><b>Дуу оруулга:</b> өөрийн дуугаар үнэгүй, Chimege-ээр $2.99-өөс.</li>
+      <li><b>CapCut:</b> үнэгүй хувилбар хангалттай.</li>
+      <li><b>Хугацаа:</b> 3–4 цаг (AI клип 1 цаг, зураг авалт 1 цаг, угсралт 1–2 цаг).</li>
+    </ul>
+  </div>
+</div>
+
+<div class="avoid">
+<h2>AI шошго ба ёс зүй</h2>
+<ul>
+  <li><b>Meta-гийн шинэ дүрэм (2026.12.02):</b> хүн бодит зураг, бичлэг гэж андуурч болохуйц AI контентод шошго заавал тавина. Шошгогүй нийтэлбэл таныг дагадаггүй хүмүүст санал болгогдохгүй, давтагдвал бүртгэлд хязгаарлалт тавина. Facebook, Instagram-д нийтлэхдээ "AI label" сонголтыг идэвхжүүлнэ.</li>
+  <li><b>Хуурамч нотолгоо бүү хий:</b> AI-аар хийсэн "эцэг эхийн сэтгэгдэл", "өмнөх сурагчид", AI "багш" ашиглахгүй. AI дүрс зөвхөн дүрслэлийн зорилготой байна.</li>
+  <li><b>Жинхэнэ хүүхдийн зургийг AI-д бүү оруул:</b> бодит хүүхдийн нүүрийг AI-аар өөрчлөх, хөдөлгөөнд оруулахгүй.</li>
+  <li><b>Төгсгөлд ил тод бич:</b> "Зарим дүрсийг AI-аар бүтээв. Хүүхэд тань ч ингэж сурна."</li>
+</ul>
+</div>
+
+<div class="src">Эх сурвалж: VideoGen, "The Best AI Video Models in 2026" (videogen.io/best-ai-video-models, 2026.12); Engadget, "Meta will start penalizing accounts that don't label 'realistic' AI content" (2026.12.02); Chimege Reader үнийн хуудас (reader.chimege.com); ElevenLabs Models documentation (elevenlabs.io/docs/overview/models); Composio дээрх Gemini Omni 1.2 Flash-ийн үнэ (1080p: $0.104/сек).</div>
+
+</body>
+</html>

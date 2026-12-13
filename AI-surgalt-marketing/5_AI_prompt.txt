@@ -1,0 +1,44 @@
+AI ВИДЕОНЫ PROMPT-УУД — "AI-г хуулахад уу, бүтээхэд үү?" reel
+================================================================
+Загвар: Gemini Omni Flash (эсвэл Veo 3.1, Kling v3, Seedance 2.x)
+Тохиргоо: босоо 9:16 · 1080p · доор бичсэн урттай
+Prompt-ыг бүтнээр нь хуулж тавина. Текст, хадмал, дуу оруулгыг дараа нь CapCut дээр нэмнэ.
+
+
+КЛИП A — 1-р хэсэг, дэгээ (4 сек) — жишээ нь гарсан: 4a_AI_jishee_klip-A.mp4
+--------------------------------------------------------------------------
+Vertical smartphone video, photorealistic, looks like real handheld phone footage, not cinematic. Winter evening in a small apartment in Ulaanbaatar, frost on the window, distant city lights outside. A high school student in a grey hoodie sits on a sofa, seen from behind and slightly to the side, face not visible, quietly staring at a phone. The phone screen glow lights the side of the hoodie. Warm table lamp light, natural colors, slight grain. The camera slowly pushes in toward the shoulder. Quiet room tone, faint traffic outside. No dialogue, no music, no on-screen text, no subtitles, no logos, phone screen content blurred and unreadable.
+
+
+КЛИП B — 2-р хэсэг, асуудал (4 сек) — бодит дэлгэцийн бичлэг авч чадахгүй бол
+---------------------------------------------------------------------------
+Vertical smartphone video, photorealistic handheld footage. Night, a student's desk lit only by a laptop screen. Over-the-shoulder view from behind, face not visible. The student scrolls quickly, then leans back in the chair looking bored. Cool blue screen light, dark room, slight grain. Laptop screen blurred and unreadable. No dialogue, no music, no on-screen text, no subtitles, no logos.
+
+
+КЛИП C — 3-р хэсэг, лабын дүрс (6 сек)
+--------------------------------------
+Vertical smartphone video, photorealistic, natural handheld look. Bright computer classroom on a winter afternoon, soft daylight through large windows. Three high school students sit at desktop computers working on creative projects; one points at a monitor and the others lean in and smile. The camera glides slowly along the row of desks at shoulder height. Monitor screens softly blurred, no readable text. Warm, natural colors. Light keyboard sounds and quiet chatter, no clear speech. No on-screen text, no subtitles, no logos.
+
+
+КЛИП D — 4-р хэсэг, тооны дэвсгэр (5 сек)
+-----------------------------------------
+Vertical abstract motion background. Deep navy blue background with thin glowing lime-green lines forming a slowly moving network of connected dots, gentle parallax, calm and minimal, large empty space in the center for text to be added later. No text, no letters, no numbers, no logos, no people. Soft ambient hum.
+
+
+КЛИП E — 6-р хэсэг, эцэг эхэд үзүүлж буй дүрс (4 сек)
+----------------------------------------------------
+Vertical smartphone video, photorealistic handheld footage. Evening at a kitchen table in a Mongolian family apartment, warm light. A high school student proudly shows a mother an app on a phone; the mother leans in, smiles and nods. Filmed from slightly behind the student's shoulder so the student's face is mostly hidden; the mother's face looks natural. Phone screen blurred. Natural colors, slight grain. Quiet room sound, no clear speech, no music. No on-screen text, no subtitles, no logos.
+
+
+БОДИТООР АВАХ ХЭСГҮҮД (AI-аар хийхгүй)
+--------------------------------------
+- 2-р хэсэг: чатботоос даалгавар хуулж буй дэлгэцийн бичлэг
+- 3-р хэсэг: багш нарын өөрсдөө хийсэн постер, видео, вэб сайт, аппын дэлгэцийн бичлэг
+- 5-р хэсэг: багш камер руу харж ярих хэсэг
+- 6-р хэсэг: лабын өргөн зураг (2 сек)
+- 4, 7-р хэсгийн тоо, текст, мэдээллийн дэлгэц: CapCut эсвэл Canva дээр
+
+НИЙТЛЭХДЭЭ
+----------
+- Facebook, Instagram дээр "AI label" сонголтыг заавал идэвхжүүлнэ (Meta-гийн 2026.12.02-ны дүрэм).
+- Төгсгөлд нь: "Зарим дүрсийг AI-аар бүтээв. Хүүхэд тань ч ингэж сурна."
